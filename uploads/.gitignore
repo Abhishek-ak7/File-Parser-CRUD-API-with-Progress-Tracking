@@ -1,0 +1,7 @@
+# Ignore all files in uploads directory except sample files
+*
+!.gitignore
+!sample_data.csv
+!sample_products.xlsx
+!sample_logs.txt
+!large_test_data.csv

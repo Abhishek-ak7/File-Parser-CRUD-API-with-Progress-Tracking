@@ -1,0 +1,11 @@
+product_id	product_name	category	price	stock	rating	supplier
+P001	Laptop Pro	Electronics	1200.00	15	4.5	TechSuppliers
+P002	Wireless Mouse	Electronics	45.99	100	4.2	TechSuppliers
+P003	Mechanical Keyboard	Electronics	89.99	50	4.7	KeyTech
+P004	Gaming Headset	Electronics	129.99	30	4.3	AudioPro
+P005	Monitor 27"	Electronics	299.99	25	4.6	DisplayCo
+P006	Office Chair	Furniture	199.99	20	4.1	FurnitureWorld
+P007	Desk Lamp	Furniture	34.99	75	4.0	LightSolutions
+P008	Coffee Maker	Appliances	79.99	40	4.4	KitchenPro
+P009	Blender	Appliances	49.99	60	4.2	KitchenPro
+P010	Smartphone	Electronics	899.99

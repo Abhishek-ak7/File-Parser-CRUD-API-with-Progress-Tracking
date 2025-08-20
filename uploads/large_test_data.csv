@@ -1,0 +1,12 @@
+transaction_id,user_id,amount,currency,transaction_date,status,payment_method,category,merchant,country
+100001,USER001,150.50,USD,2024-01-15 08:30:15,completed,credit_card,shopping,Amazon,US
+100002,USER002,89.99,USD,2024-01-15 08:32:45,completed,paypal,entertainment,Netflix,US
+100003,USER003,45.25,EUR,2024-01-15 08:35:22,pending,debit_card,food,UberEats,DE
+100004,USER004,200.00,USD,2024-01-15 08:40:18,completed,credit_card,travel,Expedia,US
+100005,USER005,12.99,GBP,2024-01-15 08:45:33,completed,apple_pay,subscription,Spotify,UK
+100006,USER006,75.50,USD,2024-01-15 08:47:12,failed,credit_card,shopping,Walmart,US
+100007,USER007,300.00,CAD,2024-01-15 08:48:05,completed,debit_card,utilities,HydroOne,CA
+100008,USER008,22.75,USD,2024-01-15 08:50:29,completed,google_pay,food,Starbucks,US
+100009,USER009,1500.00,USD,2024-01-15 08:52:14,completed,credit_card,electronics,BestBuy,US
+100010,USER010,45.00,USD,2024-01-15 08:53:47,completed,paypal,entertainment,DisneyPlus,US
+# ... (repeat this pattern to create a large file with 1000+ lines)
