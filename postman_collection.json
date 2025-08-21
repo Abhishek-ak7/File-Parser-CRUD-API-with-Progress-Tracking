@@ -1,0 +1,70 @@
+{
+  "info": {
+    "name": "File Parser API",
+    "_postman_id": "d3f4a1e6-1234-5678-9101-abcdef123456",
+    "description": "Postman collection for testing the File Parser API (upload + status check).",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Upload File",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          },
+          {
+            "key": "Content-Type",
+            "value": "multipart/form-data"
+          }
+        ],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "file",
+              "type": "file",
+              "src": "sample.csv"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://localhost:8000/files",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["files"]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Get File Status",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "accept",
+            "value": "application/json"
+          }
+        ],
+        "url": {
+          "raw": "http://localhost:8000/files/{{file_id}}",
+          "protocol": "http",
+          "host": ["localhost"],
+          "port": "8000",
+          "path": ["files", "{{file_id}}"]
+        }
+      },
+      "response": []
+    }
+  ],
+  "variable": [
+    {
+      "key": "file_id",
+      "value": "bbf05398-ba2e-49f1-a026-33b6819aa95f"
+    }
+  ]
+}
