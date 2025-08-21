@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.pytest_cache/
+*.mypy_cache/
+*.coverage
+.env
+.env.local
+
+# Docker
+*.log
+docker-compose.override.yml
+**/uploads/
+**/pgdata/
+
+# VSCode
+.vscode/
+
+# Mac
+.DS_Store
+
+# Node / frontend (if you have React/JS frontend)
+node_modules/
+dist/
+build/
